@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en" class="h-full bg-gray-50 dark:bg-gray-950">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AI Matching Explained — Million Matrimony</title>
+  <meta name="description" content="Understand how AI matching works at Million Matches: signals used, model logic, fairness, user controls, metrics, and transparency." />
+  <meta name="theme-color" content="#e11d48" />
+  <script>(function(){try{const t=localStorage.getItem('theme');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches)){document.documentElement.classList.add('dark');}}catch(e){}})();</script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config={theme:{extend:{colors:{brand:{50:'#fff1f5',100:'#ffe4ea',200:'#fecdd6',300:'#fda4b7',400:'#fb7185',500:'#f43f5e',600:'#e11d48',700:'#be123c',800:'#9f1239',900:'#881337',950:'#4a061c'}},boxShadow:{soft:'0 1px 2px rgba(0,0,0,.06),0 8px 24px rgba(0,0,0,.06)'}}}};</script>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,300..700,0..1,-50..200" rel="stylesheet">
+  <style>.material-symbols-rounded{font-variation-settings:'FILL'0,'wght'500,'GRAD'0,'opsz'24;vertical-align:middle}:target{scroll-margin-top:84px}</style>
+</head>
+<body class="h-full antialiased text-gray-900 dark:text-gray-100">
+
+  <header class="sticky top-0 z-50 border-b border-gray-200/70 dark:border-white/10 bg-white/80 dark:bg-gray-950/70 backdrop-blur">
+    <div class="mx-auto max-w-7xl px-4 md:px-6 lg:px-8 py-3 flex items-center gap-3">
+      <a href="web.html" class="flex items-center gap-2"><span class="h-10 w-10 rounded-xl bg-gradient-to-br from-brand-600 to-fuchsia-600 grid place-content-center text-white"><span class="material-symbols-rounded">favorite</span></span><span class="text-lg font-semibold">Million Matrimony</span></a>
+      <nav class="ml-6 hidden lg:flex items-center gap-6 text-sm">
+        <a href="ai-matching.html" class="text-brand-700 dark:text-brand-300 font-medium">AI Matching</a>
+        <a href="how-it-works.html" class="hover:text-brand-700 dark:hover:text-brand-300">How it works</a>
+        <a href="trust-safety.html" class="hover:text-brand-700 dark:hover:text-brand-300">Trust & Safety</a>
+      </nav>
+      <div class="ml-auto"><button id="themeToggle" class="p-2 rounded-lg hover:bg-gray-100 dark:hover:bg-white/5" aria-label="Theme"><span class="material-symbols-rounded block dark:hidden">dark_mode</span><span class="material-symbols-rounded hidden dark:block">light_mode</span></button></div>
+    </div>
+  </header>
+
+  <a id="top"></a>
+  <section class="py-12">
+    <div class="mx-auto max-w-7xl px-4 md:px-6 lg:px-8">
+      <h1 class="text-4xl md:text-5xl font-bold">AI Matching Explained</h1>
+      <p class="mt-3 text-gray-600 dark:text-gray-300 max-w-3xl">We built an AI system that reduces noise and highlights relevant profiles—while keeping you in control.</p>
+
+      <div class="mt-6 grid lg:grid-cols-3 gap-6">
+        <article class="lg:col-span-2 rounded-2xl border border-gray-200 dark:border-white/10 bg-white dark:bg-gray-900 p-6 shadow-soft">
+          <h2 class="text-xl font-semibold">Signals we consider</h2>
+          <ul class="mt-2 list-disc list-inside text-sm text-gray-700 dark:text-gray-200 space-y-1">
+            <li><strong>Preferences</strong> — age range, location radius, languages, lifestyle, education, profession</li>
+            <li><strong>Profile strength</strong> — completeness, recency, clarity of intent</li>
+            <li><strong>Mutual fit</strong> — how much your preferences and the other person’s align</li>
+            <li><strong>Engagement quality</strong> — respectful messages, timely replies (spammy behavior is down‑ranked)</li>
+            <li><strong>Safety signals</strong> — risk flags never shown to users but used to filter harms</li>
+          </ul>
+
+          <h2 class="mt-6 text-xl font-semibold">How scoring works</h2>
+          <p class="mt-2 text-sm text-gray-700 dark:text-gray-200">Each candidate receives a relevance score based on weighted signals. We only send alerts when the score crosses a quality threshold, lowering noise. You can always open discovery to view more profiles beyond alerts.</p>
+
+          <h2 class="mt-6 text-xl font-semibold">Your controls</h2>
+          <ul class="mt-2 list-disc list-inside text-sm text-gray-700 dark:text-gray-200 space-y-1">
+            <li>Edit preferences any time; changes apply instantly to new suggestions</li>
+            <li>Mute topics or keywords that don’t work for you</li>
+            <li>Adjust alert frequency or pause alerts entirely</li>
+            <li>Report low‑quality or suspicious profiles to improve the system</li>
+          </ul>
+
+          <h2 class="mt-6 text-xl font-semibold">Fairness & sensitive attributes</h2>
+          <p class="mt-2 text-sm text-gray-700 dark:text-gray-200">We do not use sensitive attributes to <em>rank</em> by default. Where you explicitly set cultural preferences, the system reflects your choice within our policies and the law. We audit for unintended bias, monitor false positives/negatives, and provide easy overrides.</p>
+
+          <h2 class="mt-6 text-xl font-semibold">Transparency & limits</h2>
+          <p class="mt-2 text-sm text-gray-700 dark:text-gray-200">AI matching is a guide, not a guarantee. Scores reflect available information at a point in time and evolve as profiles change. Use assisted introductions and verification to add human context to the decision.</p>
+        </article>
+
+        <aside class="rounded-2xl border border-gray-200 dark:border-white/10 bg-white dark:bg-gray-900 p-6 shadow-soft">
+          <h3 class="font-semibold">Glossary (quick)</h3>
+          <dl class="mt-2 text-sm text-gray-700 dark:text-gray-200 space-y-2">
+            <div><dt class="font-medium">Precision</dt><dd>Share of suggested matches that you liked.</dd></div>
+            <div><dt class="font-medium">Recall</dt><dd>Share of all good candidates that were surfaced to you.</dd></div>
+            <div><dt class="font-medium">Threshold</dt><dd>Minimum score needed for an alert.</dd></div>
+            <div><dt class="font-medium">Risk filter</dt><dd>Background checks and safety heuristics that reduce harm.</dd></div>
+          </dl>
+          <div class="mt-4 text-sm">
+            <a class="underline" href="glossary.html">See full Glossary</a><br>
+            <a class="underline" href="trust-safety.html">Visit Trust & Safety Center</a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-10">
+    <div class="mx-auto max-w-7xl px-4 md:px-6 lg:px-8 rounded-2xl border border-gray-200 dark:border-white/10 bg-white dark:bg-gray-900 p-6 shadow-soft">
+      <h2 class="text-xl font-semibold">Example metrics we track</h2>
+      <ul class="mt-2 grid sm:grid-cols-2 lg:grid-cols-4 gap-3 text-sm">
+        <li class="rounded-xl bg-gray-50 dark:bg-white/5 p-3"><strong>Response uplift</strong><br>Verified vs non‑verified profiles</li>
+        <li class="rounded-xl bg-gray-50 dark:bg-white/5 p-3"><strong>Time to first intro</strong><br>From sign‑up to assisted call</li>
+        <li class="rounded-xl bg-gray-50 dark:bg-white/5 p-3"><strong>Irrelevant alerts</strong><br>Cases flagged and reduced</li>
+        <li class="rounded-xl bg-gray-50 dark:bg-white/5 p-3"><strong>Safety actions</strong><br>Reports resolved within SLA</li>
+      </ul>
+      <p class="mt-3 text-xs text-gray-500 dark:text-gray-400">Metrics are directional and depend on context; we publish periodic transparency notes in the Trust & Safety Center.</p>
+    </div>
+  </section>
+
+  <footer class="border-t border-gray-200 dark:border-white/10">
+    <div class="mx-auto max-w-7xl px-4 md:px-6 lg:px-8 py-8 text-xs text-gray-500 dark:text-gray-400 flex flex-wrap items-center justify-between gap-3">
+      <p>© <span id="year"></span> CTrace Soft Solutions Pvt. Ltd.</p>
+      <div class="flex gap-3"><a href="how-it-works.html" class="hover:underline">How it works</a><a href="trust-safety.html" class="hover:underline">Trust & Safety</a></div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent=new Date().getFullYear();
+    document.getElementById('themeToggle')?.addEventListener('click',()=>{const d=document.documentElement;const n=d.classList.toggle('dark')?'dark':'light';try{localStorage.setItem('theme',n);}catch(e){}});
+    // TechArticle JSON-LD
+    const ta={"@context":"https://schema.org","@type":"TechArticle","headline":"AI Matching Explained — Million Matches","about":["matching","relevance","fairness","privacy"],"proficiencyLevel":"Beginner","author":{"@type":"Organization","name":"Million Matches"}};
+    const s=document.createElement('script');s.type='application/ld+json';s.textContent=JSON.stringify(ta);document.head.appendChild(s);
+  </script>
+</body>
+</html>
